@@ -1,5 +1,19 @@
 # Distribution, installation and updates
 
+## Current download
+
+The current public candidate is [v1.0.0-rc.2](https://github.com/karavaevflow/adaptive-reader/releases/tag/v1.0.0-rc.2), which fixes repeated PDF page images and two-page navigation in rc.1. Download either the [DMG](https://github.com/karavaevflow/adaptive-reader/releases/download/v1.0.0-rc.2/AdaptiveReader-v1.0.0-rc.2.dmg) with its [checksum](https://github.com/karavaevflow/adaptive-reader/releases/download/v1.0.0-rc.2/AdaptiveReader-v1.0.0-rc.2.dmg.sha256), or the [ZIP](https://github.com/karavaevflow/adaptive-reader/releases/download/v1.0.0-rc.2/AdaptiveReader-v1.0.0-rc.2.zip) with its [checksum](https://github.com/karavaevflow/adaptive-reader/releases/download/v1.0.0-rc.2/AdaptiveReader-v1.0.0-rc.2.sha256). The published files were downloaded again and verified against their sidecars and the final local artifacts. [Exact hashes and provenance](../Research/v1.0-rc.2/distribution.json).
+
+Place the chosen app file and its checksum in the same folder, then run one matching command in Terminal:
+
+```sh
+shasum -a 256 -c AdaptiveReader-v1.0.0-rc.2.dmg.sha256
+# or
+shasum -a 256 -c AdaptiveReader-v1.0.0-rc.2.sha256
+```
+
+Open the DMG and copy `AdaptiveReader.app` to Applications, or expand the ZIP and move the app there. Quit any older Adaptive Reader before replacing it; keep the library and a separate backup.
+
 ## Current signing status
 
 Candidate builds are universal (Apple silicon and Intel), target macOS 15.0+, use the stable `com.karavaevflow.AdaptiveReader` identity, and have a local ad-hoc signature. **They are not Developer ID signed or notarized.** A passing local codesign check is not an Apple trust/notarization assessment. Exact tested OS versions and open stable gates are in [current candidate acceptance](v1.0-rc.2.md).

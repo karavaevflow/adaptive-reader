@@ -3,6 +3,7 @@
   "compiledSource": "8f88d0ff81dc705db58386bd6fe2547933e61d36",
   "conclusion": "success",
   "corePassed": 81,
+  "distributionEvidence": "distribution.json",
   "duplicateCase": "testDailyClosingMainWindowClosesMiniAndStopsActivity runs in Foundation and PDF navigation gate",
   "extendedUI": {
     "failed": 0,
@@ -32,7 +33,7 @@
     "skipped": 0
   },
   "productionTreeUnchanged": true,
-  "publicReleaseStatus": "pending final ZIP/DMG publication",
+  "publicReleaseStatus": "published prerelease v1.0.0-rc.2 on 2026-12-06; ZIP and DMG independently downloaded and matched SHA-256",
   "routineUIExecutions": 35,
   "run": 45453448848,
   "stabilityUI": {

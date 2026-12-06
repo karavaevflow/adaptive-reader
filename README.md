@@ -5,20 +5,21 @@
 [![macOS 15+](https://img.shields.io/badge/macOS-15%2B-111827?logo=apple&logoColor=white)](docs/distribution.md)
 [![Swift](https://img.shields.io/badge/Swift-SwiftUI%20%2B%20AppKit-F05138?logo=swift&logoColor=white)](AdaptiveReader.xcodeproj)
 [![MIT](https://img.shields.io/badge/license-MIT-2563EB)](LICENSE)
-[![CI](https://github.com/karavaevflow/adaptive-reader/actions/workflows/ci.yml/badge.svg?branch=codex%2Fpublic-stable-v1.0)](https://github.com/karavaevflow/adaptive-reader/actions/workflows/ci.yml)
+[![CI](https://github.com/karavaevflow/adaptive-reader/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/karavaevflow/adaptive-reader/actions/workflows/ci.yml)
 
 ![Adaptive Reader showing a reflowable EPUB with a source-linked highlight](docs/v0.4/v04-Reader-en-1440-light.png)
 
 ## Download
 
-> **Release status:** v1.0 is still a candidate. The published [rc.1 release](https://github.com/karavaevflow/adaptive-reader/releases/tag/v1.0.0-rc.1) has a known PDF repeated-page/navigation bug. Its corrected rc.2 build is being validated in [PR #7](https://github.com/karavaevflow/adaptive-reader/pull/7); do not treat rc.1 as the recommended download. The [hotfix ledger](docs/v1.0-rc.2.md) records current evidence.
+> **Current download: [v1.0.0-rc.2](https://github.com/karavaevflow/adaptive-reader/releases/tag/v1.0.0-rc.2).** It fixes repeated PDF page images and two-page navigation. The older rc.1 has that defect and is superseded. This is a validated **prerelease**, not stable v1.0; [remaining release gates](https://github.com/karavaevflow/adaptive-reader/issues/8) are tracked openly.
 
-| Route | What you get | Status |
-| --- | --- | --- |
-| [GitHub Releases](https://github.com/karavaevflow/adaptive-reader/releases) | Universal `.zip` app and SHA-256 checksum | Public rc.1 has the PDF defect; rc.2 pending |
-| [Build from source](#build-from-source) | A local development build in Xcode | Available now with full Xcode |
+| Route | What you get |
+| --- | --- |
+| [Download DMG](https://github.com/karavaevflow/adaptive-reader/releases/download/v1.0.0-rc.2/AdaptiveReader-v1.0.0-rc.2.dmg) · [SHA-256](https://github.com/karavaevflow/adaptive-reader/releases/download/v1.0.0-rc.2/AdaptiveReader-v1.0.0-rc.2.dmg.sha256) | Open the disk image, then copy `AdaptiveReader.app` to Applications. |
+| [Download ZIP](https://github.com/karavaevflow/adaptive-reader/releases/download/v1.0.0-rc.2/AdaptiveReader-v1.0.0-rc.2.zip) · [SHA-256](https://github.com/karavaevflow/adaptive-reader/releases/download/v1.0.0-rc.2/AdaptiveReader-v1.0.0-rc.2.sha256) | Expand the archive, then move `AdaptiveReader.app` to Applications. |
+| [Build from source](#build-from-source) | Compile the development app locally with full Xcode. |
 
-The app requires **macOS 15.0 or later** and supports Apple silicon and Intel. Published candidates are **ad-hoc signed, without Developer ID signing or notarization**. Read [installation, Gatekeeper, updates, and backup guidance](docs/distribution.md) before replacing an installed copy. No Homebrew cask or automatic updater is published yet.
+Use the matching checksum file for the format you choose (`shasum -a 256 -c <checksum-file>` in Terminal). The app requires **macOS 15.0 or later** and supports Apple silicon and Intel. This candidate is **ad-hoc signed, without Developer ID signing or notarization**. Read [installation, Gatekeeper, updates, and backup guidance](docs/distribution.md) before replacing an installed copy. No Homebrew cask or automatic updater is published yet.
 
 ## What it does
 
@@ -55,7 +56,6 @@ Install full Xcode, select it in **Xcode → Settings → Locations → Command 
 ```sh
 git clone https://github.com/karavaevflow/adaptive-reader.git
 cd adaptive-reader
-git switch codex/public-stable-v1.0
 swift test --no-parallel
 xcodebuild -project AdaptiveReader.xcodeproj -scheme AdaptiveReader -destination 'platform=macOS' build
 ```
@@ -71,6 +71,6 @@ Open `AdaptiveReader.xcodeproj` and run the shared `AdaptiveReader` scheme for a
 | Current 1.0 candidate | [rc.2 validation](docs/v1.0-rc.2.md) · [stable release gates](docs/release-gates.md) · [changelog](CHANGELOG.md) |
 | Safety and contribution | [Privacy](PRIVACY.md) · [Security](SECURITY.md) · [Contributing](CONTRIBUTING.md) · [Licenses](NOTICE.md) |
 
-Stable v1.0 remains gated on a green candidate CI run, exact macOS 15.0 runtime, fresh system accessibility review, and downloaded installation/update checks. Real-model evaluation remains deferred. See the linked ledger for what has actually been tested; a prerelease label does not imply those gates passed.
+The [rc.2 CI](https://github.com/karavaevflow/adaptive-reader/actions/runs/45453448848) passed all six jobs. Stable v1.0 remains gated on exact macOS 15.0 runtime, fresh system accessibility review, and downloaded installation/update checks. Real-model evaluation remains deferred. See the linked ledger for what has actually been tested; a prerelease label does not imply those gates passed.
 
 **License:** [MIT](LICENSE). Third-party notices are in [NOTICE.md](NOTICE.md).
