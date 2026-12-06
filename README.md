@@ -1,57 +1,57 @@
-# Adaptive Reader
+<h1 align="center">Adaptive Reader</h1>
 
-**A native reading workspace for macOS.** Read PDF and EPUB offline, keep your place across sessions, and turn passages into source-linked notes, cards, and connections.
+<p align="center"><strong>Read deeply. Remember more. Connect ideas.</strong></p>
 
-[![macOS 15+](https://img.shields.io/badge/macOS-15%2B-111827?logo=apple&logoColor=white)](docs/distribution.md)
-[![Swift](https://img.shields.io/badge/Swift-SwiftUI%20%2B%20AppKit-F05138?logo=swift&logoColor=white)](AdaptiveReader.xcodeproj)
-[![MIT](https://img.shields.io/badge/license-MIT-2563EB)](LICENSE)
-[![CI](https://github.com/karavaevflow/adaptive-reader/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/karavaevflow/adaptive-reader/actions/workflows/ci.yml)
+<p align="center">
+A native macOS workspace for reading PDFs and EPUBs, taking source-linked notes, and building your personal knowledge library.
+</p>
 
-![Adaptive Reader showing a reflowable EPUB with a source-linked highlight](docs/v0.4/v04-Reader-en-1440-light.png)
+<p align="center">
+  <a href="https://github.com/karavaevflow/adaptive-reader/releases"><strong>Download for macOS</strong></a> ·
+  <a href="#features">Features</a> ·
+  <a href="#development">Development</a>
+</p>
 
-## Download
+<p align="center">macOS 15+ · Apple silicon & Intel · Open source</p>
 
-> **Current download: [v1.0.0-rc.2](https://github.com/karavaevflow/adaptive-reader/releases/tag/v1.0.0-rc.2).** It fixes repeated PDF page images and two-page navigation. The older rc.1 has that defect and is superseded. This is a validated **prerelease**, not stable v1.0; [remaining release gates](https://github.com/karavaevflow/adaptive-reader/issues/8) are tracked openly.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/v0.4/v04-Reader-en-1440-dark.png">
+  <img alt="Adaptive Reader EPUB reading workspace" src="docs/v0.4/v04-Reader-en-1440-light.png" width="100%">
+</picture>
 
-| Route | What you get |
-| --- | --- |
-| [Download DMG](https://github.com/karavaevflow/adaptive-reader/releases/download/v1.0.0-rc.2/AdaptiveReader-v1.0.0-rc.2.dmg) · [SHA-256](https://github.com/karavaevflow/adaptive-reader/releases/download/v1.0.0-rc.2/AdaptiveReader-v1.0.0-rc.2.dmg.sha256) | Open the disk image, then copy `AdaptiveReader.app` to Applications. |
-| [Download ZIP](https://github.com/karavaevflow/adaptive-reader/releases/download/v1.0.0-rc.2/AdaptiveReader-v1.0.0-rc.2.zip) · [SHA-256](https://github.com/karavaevflow/adaptive-reader/releases/download/v1.0.0-rc.2/AdaptiveReader-v1.0.0-rc.2.sha256) | Expand the archive, then move `AdaptiveReader.app` to Applications. |
-| [Build from source](#build-from-source) | Compile the development app locally with full Xcode. |
+## Features
 
-Use the matching checksum file for the format you choose (`shasum -a 256 -c <checksum-file>` in Terminal). The app requires **macOS 15.0 or later** and supports Apple silicon and Intel. This candidate is **ad-hoc signed, without Developer ID signing or notarization**. Read [installation, Gatekeeper, updates, and backup guidance](docs/distribution.md) before replacing an installed copy. No Homebrew cask or automatic updater is published yet.
+- **Read your way** — PDF and EPUB, customizable palettes, focus modes, auto-scroll and automatic reading position recovery.
+- **Turn reading into knowledge** — highlights, source-linked notes, study cards, recall sessions and Markdown export.
+- **Connect ideas across books** — cross-book search, visual knowledge canvas, comparisons and reading paths.
+- **Go beyond the page** — split and bilingual reading, OCR, on-device text-to-speech and optional AI assistance for PDFs.
+- **Keep control of your data** — read and study offline; AI is disabled by default and supports local Ollama or an explicitly configured HTTPS endpoint.
 
-## What it does
+<table>
+  <tr>
+    <td width="50%"><img src="docs/screenshots/Library-en-1440-light.png" alt="Personal library"><br><sub><strong>Library</strong> — your books in one place.</sub></td>
+    <td width="50%"><img src="docs/v0.4/v04-Notes-en-1440-light.png" alt="Source-linked notes"><br><sub><strong>Study</strong> — capture and revisit ideas.</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="docs/v0.5/v05-Canvas-en-1440-light.png" alt="Knowledge canvas"><br><sub><strong>Knowledge</strong> — connect ideas across books.</sub></td>
+    <td width="50%"><img src="docs/v0.3/screenshots/v03-Companion-en-1440-light.png" alt="Optional PDF AI companion"><br><sub><strong>AI Companion</strong> — explore passages with source references.</sub></td>
+  </tr>
+</table>
 
-- **Read locally:** import a managed copy or keep a read-only link to a PDF/EPUB; verify the source checksum on reopen. Search, select, follow links, bookmark, switch PDF palettes, and restore your position.
-- **Make room for reading:** Focus, Spotlight, Mini Reader, timed sessions, auto-scroll, scheduled palettes, and an offline Command Center (`⌘K`). A manual gesture stops auto-scroll; closing the reading window stops the session.
-- **Study with the source in reach:** EPUB reflow, highlights, notes, editable cards, Recall, Markdown export, and on-device Listen & Read. Notes, citations, and cards use versioned source anchors.
-- **Connect books:** local cross-book search, comparison, Canvas relationships, Timeline, and editable reading paths. Split and Bilingual Reading, per-page Vision OCR, and optional private Replay/Insights extend the workspace.
-- **Choose AI explicitly:** the PDF Companion can use a configured local Ollama model or a consented HTTPS endpoint. It is off by default, makes no request when opening a book, and cites source passages. No model is bundled. [Data handling](PRIVACY.md) · [integration limits](docs/v0.3.md).
+## Get the app
 
-The interface supports English and Russian, System/Light/Dark shell themes, compact layouts, keyboard commands, and macOS accessibility settings. The PDF Color Engine keeps selection and links in PDFKit and returns complex pages to Original when selective recoloring is unsafe. [Design system](docs/adaptive-design-system.md) · [reader architecture](docs/reader-architecture.md) · [Color Engine research](Research/README.md).
+[**Download DMG**](https://github.com/karavaevflow/adaptive-reader/releases/download/v1.0.0-rc.2/AdaptiveReader-v1.0.0-rc.2.dmg) · [All releases & checksums](https://github.com/karavaevflow/adaptive-reader/releases)
+
+Open the disk image and move AdaptiveReader to Applications. Available in English and Russian.
+
+The current build is a prerelease, ad-hoc signed and not notarized. See the [installation guide](docs/distribution.md) before installing or updating.
+
+## Development
+
+Built with Swift, SwiftUI, AppKit and PDFKit. Requires full Xcode.
 
 <details>
-<summary>Useful keyboard commands</summary>
-
-| Shortcut | Action |
-| --- | --- |
-| `⌘O` / `⇧⌘O` | Import a copy / linked book |
-| `⌘F` | Search the current book or library |
-| `⌘D` | Toggle a bookmark |
-| `⌘K` | Open Command Center |
-| `⇧⌘F` / `Esc` | Enter / leave Focus |
-| `⌘[` / `⌘]` | Smart Back / Forward |
-| `⇧⌘L` | Open Study |
-| `⇧⌘J` | Open Knowledge |
-| `⇧⌘E` | Open Extended Reading |
-| `⇧⌘W` | Close the current book |
-
-</details>
-
-## Build from source
-
-Install full Xcode, select it in **Xcode → Settings → Locations → Command Line Tools**, then clone and build:
+<summary>Build from source</summary>
 
 ```sh
 git clone https://github.com/karavaevflow/adaptive-reader.git
@@ -60,17 +60,12 @@ swift test --no-parallel
 xcodebuild -project AdaptiveReader.xcodeproj -scheme AdaptiveReader -destination 'platform=macOS' build
 ```
 
-Open `AdaptiveReader.xcodeproj` and run the shared `AdaptiveReader` scheme for a development app. The command-line test scheme, UI acceptance, and universal Release packaging run in [macOS CI](.github/workflows/ci.yml). `swift run AdaptiveReaderPreview` launches the development executable. [Reproducible candidate packaging](docs/distribution.md) records the release toolchain and checks.
+Open `AdaptiveReader.xcodeproj` and run the AdaptiveReader scheme.
 
-## Project status and documentation
+</details>
 
-| Area | Evidence |
-| --- | --- |
-| Foundation, offline PDF, daily reading | [Phase 0](docs/phase-0.md) · [v0.1](docs/v0.1.md) · [v0.2](docs/v0.2.md) |
-| AI, EPUB, study, connected knowledge, extended reading | [v0.3](docs/v0.3.md) · [v0.4](docs/v0.4.md) · [v0.5](docs/v0.5.md) · [v0.6](docs/v0.6.md) |
-| Current 1.0 candidate | [rc.2 validation](docs/v1.0-rc.2.md) · [stable release gates](docs/release-gates.md) · [changelog](CHANGELOG.md) |
-| Safety and contribution | [Privacy](PRIVACY.md) · [Security](SECURITY.md) · [Contributing](CONTRIBUTING.md) · [Licenses](NOTICE.md) |
+[Architecture](docs/reader-architecture.md) · [Changelog](CHANGELOG.md) · [Release status](docs/release-gates.md) · [Contributing](CONTRIBUTING.md) · [CI](.github/workflows/ci.yml)
 
-The [rc.2 CI](https://github.com/karavaevflow/adaptive-reader/actions/runs/45453448848) passed all six jobs. Stable v1.0 remains gated on exact macOS 15.0 runtime, fresh system accessibility review, and downloaded installation/update checks. Real-model evaluation remains deferred. See the linked ledger for what has actually been tested; a prerelease label does not imply those gates passed.
+---
 
-**License:** [MIT](LICENSE). Third-party notices are in [NOTICE.md](NOTICE.md).
+[Privacy](PRIVACY.md) · [Security](SECURITY.md) · [MIT License](LICENSE) · [Third-party notices](NOTICE.md)
