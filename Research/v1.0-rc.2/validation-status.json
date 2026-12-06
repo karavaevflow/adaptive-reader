@@ -1,0 +1,56 @@
+{
+  "applicationImplementationSource": "97438ec2f348f2c4d2c84541c4d665cc6298451e",
+  "compiledSource": "8f88d0ff81dc705db58386bd6fe2547933e61d36",
+  "conclusion": "success",
+  "corePassed": 81,
+  "distributionEvidence": "distribution.json",
+  "duplicateCase": "testDailyClosingMainWindowClosesMiniAndStopsActivity runs in Foundation and PDF navigation gate",
+  "extendedUI": {
+    "failed": 0,
+    "passed": 3,
+    "skipped": 0
+  },
+  "foundationUI": {
+    "failed": 0,
+    "passed": 19,
+    "skipped": 5
+  },
+  "installedProductionUI": {
+    "failed": 0,
+    "passed": 1,
+    "skipped": 0
+  },
+  "jobsFailed": 0,
+  "jobsPassed": 6,
+  "knowledgeUI": {
+    "failed": 0,
+    "passed": 4,
+    "skipped": 0
+  },
+  "pdfNavigationUI": {
+    "failed": 0,
+    "passed": 2,
+    "skipped": 0
+  },
+  "productionTreeUnchanged": true,
+  "publicReleaseStatus": "published prerelease v1.0.0-rc.2 on 2026-12-06; ZIP and DMG independently downloaded and matched SHA-256",
+  "routineUIExecutions": 35,
+  "run": 45453448848,
+  "stabilityUI": {
+    "durationSeconds": 1818.8,
+    "failed": 0,
+    "passed": 1,
+    "skipped": 0
+  },
+  "stableReleaseStatus": "not declared; see issue #8",
+  "supersededFailures": [
+    44717280568,
+    45046359106
+  ],
+  "uniqueRoutineUICases": 34,
+  "visualUI": {
+    "failed": 0,
+    "passed": 6,
+    "skipped": 0
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "appBuild": "11",
+  "architectures": [
+    "x86_64",
+    "arm64"
+  ],
+  "assets": {
+    "AdaptiveReader-v1.0.0-rc.2.dmg": {
+      "bytes": 7038659,
+      "downloadMatchesFinalLocal": true,
+      "sha256": "cbd1db38eff2b17b7a838673b985d0ec78037f6c31b3cfc72e60f3b1068b9c1c",
+      "url": "https://github.com/karavaevflow/adaptive-reader/releases/download/v1.0.0-rc.2/AdaptiveReader-v1.0.0-rc.2.dmg"
+    },
+    "AdaptiveReader-v1.0.0-rc.2.dmg.sha256": {
+      "bytes": 97,
+      "downloadMatchesFinalLocal": true,
+      "sha256": "010e5f40979f8b04bd393ffdfaef7de0a8535b0cf5a87203e41a57d223f0925b",
+      "url": "https://github.com/karavaevflow/adaptive-reader/releases/download/v1.0.0-rc.2/AdaptiveReader-v1.0.0-rc.2.dmg.sha256"
+    },
+    "AdaptiveReader-v1.0.0-rc.2.sha256": {
+      "bytes": 97,
+      "downloadMatchesFinalLocal": true,
+      "sha256": "52d95199d6530af89c3bfbf573ba2632b0fb34c977decbb0fac7c4b36eb57c2f",
+      "url": "https://github.com/karavaevflow/adaptive-reader/releases/download/v1.0.0-rc.2/AdaptiveReader-v1.0.0-rc.2.sha256"
+    },
+    "AdaptiveReader-v1.0.0-rc.2.zip": {
+      "bytes": 5246429,
+      "downloadMatchesFinalLocal": true,
+      "sha256": "f1de5e57a34823a059d52171371934f2aac0657836bfd0f667ab704bd08b7a7f",
+      "url": "https://github.com/karavaevflow/adaptive-reader/releases/download/v1.0.0-rc.2/AdaptiveReader-v1.0.0-rc.2.zip"
+    }
+  },
+  "ciRun": 45453448848,
+  "compiledSource": "8f88d0ff81dc705db58386bd6fe2547933e61d36",
+  "documentationCommitInPackage": "8d9934a552370ed6629f424e109de0b6e8cb38e7",
+  "minimumMacOS": "15.0",
+  "notarized": false,
+  "prerelease": true,
+  "publicBrowserQuarantineInstallVerified": false,
+  "publishedDate": "2026-12-06",
+  "releaseURL": "https://github.com/karavaevflow/adaptive-reader/releases/tag/v1.0.0-rc.2",
+  "signature": "local ad-hoc",
+  "version": "v1.0.0-rc.2"
+}
