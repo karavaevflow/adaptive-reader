@@ -17,7 +17,7 @@
   "notarized": false,
   "sdk": "15.5",
   "signature": "local ad-hoc",
-  "sourceCommit": "97438ec2f348f2c4d2c84541c4d665cc6298451e",
+  "sourceCommit": "8f88d0ff81dc705db58386bd6fe2547933e61d36",
   "toolchain": "Xcode 16.4\nBuild version 16F6",
   "version": "v1.0.0-rc.2"
 }

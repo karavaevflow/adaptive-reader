@@ -20,14 +20,14 @@
       }
     }
   ],
-  "environmentDescription": "AdaptiveReader \u00b7 Built with macOS 15.7.9",
+  "environmentDescription": "AdaptiveReader · Built with macOS 15.7.9",
   "expectedFailures": 0,
   "failedTests": 0,
-  "finishTime": 1795171453.793,
+  "finishTime": 1795545524.878,
   "passedTests": 6,
   "result": "Passed",
   "skippedTests": 0,
-  "startTime": 1795170166.802,
+  "startTime": 1795544076.721,
   "statistics": [],
   "testFailures": [],
   "title": "Test - AdaptiveReader",

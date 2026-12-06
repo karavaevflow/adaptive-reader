@@ -1,8 +1,10 @@
 # Changelog
 
-## 1.0.0-rc.2 — 2026-11-20
+## 1.0.0-rc.2 — 2026-12-06
 
 Fix repeated/stale PDF page images in selected palettes and incorrect Original fallback by moving page cache/eligibility state out of PDFKit-created page subclasses. Fix Next/Previous in two-page modes across Reader, Mini Reader and Split, including separate-cover layouts and end bounds. Discard stale offscreen PDFKit focus after scrolling so counters and navigation follow the visible document. Adds native page-pixel, spread-navigation and manual-scroll regressions. Existing source files and library schemas are preserved.
+
+The candidate distribution offers a universal ZIP and a read-only DMG generated from the same signed application, each with its own SHA-256 sidecar. CI validates the installed app and the real 25-minute reading session. The app remains ad-hoc signed and unnotarized; stable v1.0 gates are tracked separately.
 
 ## 1.0.0-rc.1 — 2026-11-17
 

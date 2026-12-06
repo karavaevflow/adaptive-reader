@@ -1,32 +1,55 @@
 {
-  "applicationSource": "97438ec2f348f2c4d2c84541c4d665cc6298451e",
-  "currentTestSource": "ca89b2d0327e24569709308486c526044f4a61f9",
+  "applicationImplementationSource": "97438ec2f348f2c4d2c84541c4d665cc6298451e",
+  "compiledSource": "8f88d0ff81dc705db58386bd6fe2547933e61d36",
+  "conclusion": "success",
+  "corePassed": 81,
+  "duplicateCase": "testDailyClosingMainWindowClosesMiniAndStopsActivity runs in Foundation and PDF navigation gate",
+  "extendedUI": {
+    "failed": 0,
+    "passed": 3,
+    "skipped": 0
+  },
+  "foundationUI": {
+    "failed": 0,
+    "passed": 19,
+    "skipped": 5
+  },
+  "installedProductionUI": {
+    "failed": 0,
+    "passed": 1,
+    "skipped": 0
+  },
+  "jobsFailed": 0,
+  "jobsPassed": 6,
+  "knowledgeUI": {
+    "failed": 0,
+    "passed": 4,
+    "skipped": 0
+  },
+  "pdfNavigationUI": {
+    "failed": 0,
+    "passed": 2,
+    "skipped": 0
+  },
   "productionTreeUnchanged": true,
-  "currentRun": 45046359106,
-  "status": "pending",
-  "rootCISummariesSource": "97438ec2f348f2c4d2c84541c4d665cc6298451e",
-  "precedingRun": 44717280568,
-  "precedingAttempts": [
-    {
-      "attempt": 1,
-      "foundationJob": 136223922952,
-      "passed": 18,
-      "skipped": 5,
-      "failed": 1
-    },
-    {
-      "attempt": 2,
-      "foundationJob": 137164590538,
-      "passed": 18,
-      "skipped": 5,
-      "failed": 1
-    }
+  "publicReleaseStatus": "pending final ZIP/DMG publication",
+  "routineUIExecutions": 35,
+  "run": 45453448848,
+  "stabilityUI": {
+    "durationSeconds": 1818.8,
+    "failed": 0,
+    "passed": 1,
+    "skipped": 0
+  },
+  "stableReleaseStatus": "not declared; see issue #8",
+  "supersededFailures": [
+    44717280568,
+    45046359106
   ],
-  "failure": "Mini Reader not discovered within five seconds after starting the reading timer; native menu targeting correction pending execution. Full PDF scrolling and spread regression pass.",
-  "fastGate": "Lifecycle case deliberately repeats in the release gate; it remains in Foundation. Count unique cases separately from executions.",
-  "supersededMenuRun": {
-    "run": 45045738464,
-    "source": "b9758bdaba0d861ac0065944cf5c084954e75e23",
-    "failure": "New snapshot identity guard used label, which is empty for this native macOS menu item. Corrected to title in ca89b2d; native test runner builds. Hosted execution pending."
+  "uniqueRoutineUICases": 34,
+  "visualUI": {
+    "failed": 0,
+    "passed": 6,
+    "skipped": 0
   }
 }
