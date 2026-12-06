@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Adaptive Reader</title>
+  <defs><linearGradient id="tile" x1="0" y1="1" x2="0" y2="0"><stop stop-color="#1a1c21"/><stop offset="1" stop-color="#2e333b"/></linearGradient></defs>
+  <rect x="96" y="110" width="832" height="832" rx="180" fill="#000" opacity=".12"/>
+  <rect x="96" y="96" width="832" height="832" rx="180" fill="url(#tile)" stroke="#ffffff" stroke-opacity=".12" stroke-width="2"/>
+  <path id="page" d="M490 716 C414 671 348 649 274 672 L274 350 C274 335 280 327 292 331 C367 319 421 338 490 377 Z" fill="#f5f7fa"/>
+  <path d="M490 716 C414 671 348 649 274 672 L274 350 C274 335 280 327 292 331 C367 319 421 338 490 377 Z" transform="translate(1024 0) scale(-1 1)" fill="#d6e0e8"/>
+  <path d="M646 333 L674 328 L674 452 L660 439 L646 452 Z" fill="#6ec7ab"/>
+</svg>
