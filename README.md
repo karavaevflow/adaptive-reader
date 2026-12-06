@@ -11,15 +11,14 @@
 
 ## Download
 
-> **Current download: [v1.0.0-rc.2](https://github.com/karavaevflow/adaptive-reader/releases/tag/v1.0.0-rc.2).** It fixes repeated PDF page images and two-page navigation. The older rc.1 has that defect and is superseded. This is a validated **prerelease**, not stable v1.0; [remaining release gates](https://github.com/karavaevflow/adaptive-reader/issues/8) are tracked openly.
+> **[Download Adaptive Reader](https://github.com/karavaevflow/adaptive-reader/releases/tag/preview)** for macOS 15 or later. This is a preview build; [remaining release checks](https://github.com/karavaevflow/adaptive-reader/issues/8) are tracked openly.
 
 | Route | What you get |
 | --- | --- |
-| [Download DMG](https://github.com/karavaevflow/adaptive-reader/releases/download/v1.0.0-rc.2/AdaptiveReader-v1.0.0-rc.2.dmg) · [SHA-256](https://github.com/karavaevflow/adaptive-reader/releases/download/v1.0.0-rc.2/AdaptiveReader-v1.0.0-rc.2.dmg.sha256) | Open the disk image, then copy `AdaptiveReader.app` to Applications. |
-| [Download ZIP](https://github.com/karavaevflow/adaptive-reader/releases/download/v1.0.0-rc.2/AdaptiveReader-v1.0.0-rc.2.zip) · [SHA-256](https://github.com/karavaevflow/adaptive-reader/releases/download/v1.0.0-rc.2/AdaptiveReader-v1.0.0-rc.2.sha256) | Expand the archive, then move `AdaptiveReader.app` to Applications. |
+| [Download DMG](https://github.com/karavaevflow/adaptive-reader/releases/download/preview/Adaptive%20Reader.dmg) | Open the disk image and drag **Adaptive Reader** to **Applications**. |
 | [Build from source](#build-from-source) | Compile the development app locally with full Xcode. |
 
-Use the matching checksum file for the format you choose (`shasum -a 256 -c <checksum-file>` in Terminal). The app requires **macOS 15.0 or later** and supports Apple silicon and Intel. This candidate is **ad-hoc signed, without Developer ID signing or notarization**. Read [installation, Gatekeeper, updates, and backup guidance](docs/distribution.md) before replacing an installed copy. No Homebrew cask or automatic updater is published yet.
+The app requires **macOS 15.0 or later** and supports Apple silicon and Intel. The SHA-256 checksum is shown in the release notes. The current build is **ad-hoc signed, without Developer ID signing or notarization**; macOS may require an explicit first-open approval. Read [installation, Gatekeeper, updates, and backup guidance](docs/distribution.md). No Homebrew cask or automatic updater is published yet.
 
 ## What it does
 
