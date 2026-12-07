@@ -2,12 +2,12 @@
 
 ## Current download
 
-Download the current [Adaptive Reader DMG](https://github.com/karavaevflow/adaptive-reader/releases/download/preview/Adaptive%20Reader.dmg). It contains one application and an Applications shortcut. Open the image, drag **Adaptive Reader** onto **Applications**, eject the image, then launch the app from Applications. The release page contains its SHA-256 checksum. GitHub's automatic “Source code” links are source archives, not installers.
+Download the current [Adaptive Reader DMG](https://github.com/karavaevflow/adaptive-reader/releases/download/preview/Adaptive-Reader.dmg). It contains one application and an Applications shortcut. Open the image, drag **Adaptive Reader** onto **Applications**, eject the image, then launch the app from Applications. The release page contains its SHA-256 checksum. GitHub's automatic “Source code” links are source archives, not installers.
 
 To verify a downloaded image, compare the result of this command to the checksum in the release notes:
 
 ```sh
-shasum -a 256 'Adaptive Reader.dmg'
+shasum -a 256 Adaptive-Reader.dmg
 ```
 
 Quit any older Adaptive Reader before replacing it; keep the library and a separate backup.
@@ -48,7 +48,7 @@ xcodebuild -project AdaptiveReader.xcodeproj -scheme AdaptiveReader -configurati
 python3 scripts/package-release.py /private/tmp/AdaptiveCandidate/Build/Products/Release/AdaptiveReader.app --version v1.0.0-rc.2 --source "$(git rev-parse HEAD)" --acceptance docs/v1.0-rc.2.md --output /private/tmp/AdaptiveReader-v1.0.0-rc.2.zip
 python3 -m venv /private/tmp/AdaptiveDMGVenv
 /private/tmp/AdaptiveDMGVenv/bin/pip install -r scripts/requirements-dmg.txt
-PATH="/private/tmp/AdaptiveDMGVenv/bin:$PATH" python3 scripts/package-dmg.py /private/tmp/AdaptiveReader-v1.0.0-rc.2.zip --output '/private/tmp/Adaptive Reader.dmg'
+PATH="/private/tmp/AdaptiveDMGVenv/bin:$PATH" python3 scripts/package-dmg.py /private/tmp/AdaptiveReader-v1.0.0-rc.2.zip --output /private/tmp/Adaptive-Reader.dmg
 ```
 
 The packager refuses an existing output/checksum, dirty or untracked production source, wrong app identity/version/minimum OS, missing licenses, a non-universal executable, an output without the sandbox or with debugger entitlements. It verifies the extracted app signature and emits BUILD.json plus a SHA-256 sidecar. This verifies the build/package chain; it does not promise byte-identical compiler outputs on different Xcode versions.
