@@ -6,7 +6,7 @@ Final application/navigation source is `97438ec2f348f2c4d2c84541c4d665cc6298451e
 
 The CI candidate source `8f88d0ff81dc705db58386bd6fe2547933e61d36` changes tests, documentation and packaging only; `Sources`, package manifests and the Xcode project match `97438ec`. [Pinned CI run 45453448848](https://github.com/karavaevflow/adaptive-reader/actions/runs/45453448848) passed all six jobs. Current summaries are [Foundation](ci-foundation-summary.json), [visual](ci-visual-summary.json), [Extended](ci-extended-summary.json), [Knowledge](ci-knowledge-summary.json), [PDF navigation](ci-pdf-navigation-summary.json), [installed production](ci-release-acceptance-summary.json) and [stability](ci-stability-summary.json). Prior `97438ec` job summaries and build metadata were preserved in [prior-974/](prior-974/validation-status.json); their Foundation failure is not counted as a pass. Nine references in this folder remain attributable to `97438ec`, whose production tree is identical to the validated candidate.
 
-The [public rc.2 prerelease](https://github.com/karavaevflow/adaptive-reader/releases/tag/v1.0.0-rc.2) contains the final ZIP and DMG. [Distribution evidence](distribution.json) records their hashes, a fresh download comparison and the signing status. Browser quarantine and a clean-Mac update are still unverified stable-release gates.
+The historical rc.2 ZIP and DMG were withdrawn after the [branded installer](https://github.com/karavaevflow/adaptive-reader/releases/tag/preview) was published. [Distribution evidence](distribution.json) preserves their hashes, fresh-download comparison and signing status. Browser quarantine and a clean-Mac update are still unverified stable-release gates.
 
 ## Actual PDFKit drawing
 

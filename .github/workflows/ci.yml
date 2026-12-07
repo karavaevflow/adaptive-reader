@@ -91,8 +91,8 @@ jobs:
           "$RUNNER_TEMP/AdaptiveDMGVenv/bin/pip" install --disable-pip-version-check -r scripts/requirements-dmg.txt
           export PATH="$RUNNER_TEMP/AdaptiveDMGVenv/bin:$PATH"
           python3 scripts/package-release.py "$RUNNER_TEMP/AdaptiveRelease/Build/Products/Release/AdaptiveReader.app" --version v1.0.0-rc.2 --source "$(git rev-parse HEAD)" --acceptance docs/v1.0-rc.2.md --output dist/AdaptiveReader-v1.0.0-rc.2.zip
-          python3 scripts/package-dmg.py dist/AdaptiveReader-v1.0.0-rc.2.zip --output 'dist/Adaptive Reader.dmg'
-          hdiutil attach -nobrowse -readonly -mountpoint "$RUNNER_TEMP/AdaptiveReaderDMG" 'dist/Adaptive Reader.dmg'
+          python3 scripts/package-dmg.py dist/AdaptiveReader-v1.0.0-rc.2.zip --output 'dist/Adaptive-Reader.dmg'
+          hdiutil attach -nobrowse -readonly -mountpoint "$RUNNER_TEMP/AdaptiveReaderDMG" 'dist/Adaptive-Reader.dmg'
           test "$(readlink "$RUNNER_TEMP/AdaptiveReaderDMG/Applications")" = /Applications
           codesign --verify --deep --strict "$RUNNER_TEMP/AdaptiveReaderDMG/Adaptive Reader.app"
           test "$(find "$RUNNER_TEMP/AdaptiveReaderDMG" -mindepth 1 -maxdepth 1 ! -name '.*' | wc -l | tr -d ' ')" = 2
@@ -120,14 +120,14 @@ jobs:
           path: |
             dist/AdaptiveReader-v1.0.0-rc.2.zip
             dist/AdaptiveReader-v1.0.0-rc.2.sha256
-            dist/Adaptive Reader.dmg
-            dist/Adaptive Reader.dmg.sha256
+            dist/Adaptive-Reader.dmg
+            dist/Adaptive-Reader.dmg.sha256
             ReleaseAcceptance.xcresult
             ReleaseAcceptance-summary.json
             PDFNavigation.xcresult
             PDFNavigation-summary.json
   stability:
-    if: startsWith(github.head_ref || github.ref_name, 'codex/public-stable-v1.0')
+    if: startsWith(github.head_ref || github.ref_name, 'release/stable')
     runs-on: macos-15-intel
     timeout-minutes: 60
     steps:

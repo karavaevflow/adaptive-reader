@@ -70,7 +70,7 @@ Also includes OCR, bilingual reading, Markdown export, reading sessions, and Eng
 
 ## Installation
 
-[**Download Adaptive Reader (.dmg)**](https://github.com/karavaevflow/adaptive-reader/releases/download/preview/Adaptive%20Reader.dmg) · [Release notes and SHA-256](https://github.com/karavaevflow/adaptive-reader/releases/tag/preview)
+[**Download Adaptive Reader (.dmg)**](https://github.com/karavaevflow/adaptive-reader/releases/download/preview/Adaptive-Reader.dmg) · [Release notes and SHA-256](https://github.com/karavaevflow/adaptive-reader/releases/tag/preview)
 
 Requires macOS 15 or later. Open the disk image, drag **Adaptive Reader** onto **Applications**, eject the image, then launch it from Applications.
 
