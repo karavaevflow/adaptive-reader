@@ -8,7 +8,7 @@
 
 Read PDFs and EPUBs, capture what matters, and connect ideas across your books — in one native, offline-first app.
 
-[![Download for macOS](https://img.shields.io/badge/Download_for_macOS-24272D?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/karavaevflow/adaptive-reader/releases/tag/v1.0.0-rc.2)
+[![Download for macOS](https://img.shields.io/badge/Download_for_macOS-24272D?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/karavaevflow/adaptive-reader/releases/tag/preview)
 
 <sub>macOS 15+ · Apple silicon & Intel · Free and open source · Preview release</sub>
 
@@ -70,11 +70,11 @@ Also includes OCR, bilingual reading, Markdown export, reading sessions, and Eng
 
 ## Installation
 
-[**Download Adaptive Reader (.dmg)**](https://github.com/karavaevflow/adaptive-reader/releases/download/v1.0.0-rc.2/AdaptiveReader-v1.0.0-rc.2.dmg) · [Releases & checksums](https://github.com/karavaevflow/adaptive-reader/releases)
+[**Download Adaptive Reader (.dmg)**](https://github.com/karavaevflow/adaptive-reader/releases/download/preview/Adaptive%20Reader.dmg) · [Release notes and SHA-256](https://github.com/karavaevflow/adaptive-reader/releases/tag/preview)
 
-Requires macOS 15 or later. Open the disk image and move AdaptiveReader to Applications.
+Requires macOS 15 or later. Open the disk image, drag **Adaptive Reader** onto **Applications**, eject the image, then launch it from Applications.
 
-> **Preview release:** the current build is a prerelease, ad-hoc signed and not notarized. Read the [installation and update guide](docs/distribution.md) before installing.
+> **Preview release:** the current build is ad-hoc signed and not notarized. macOS may require an explicit first-open approval. Read the [installation and update guide](docs/distribution.md); [remaining release checks](https://github.com/karavaevflow/adaptive-reader/issues/8) are tracked openly.
 
 ## Development
 
